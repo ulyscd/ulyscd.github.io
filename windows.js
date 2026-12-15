@@ -40,7 +40,7 @@ const files={
   sabai:{title:'SabaiDAW',href:'https://github.com/ulyscd/SabaiDAW',stack:'Flask · MongoDB · Web Audio API',
     content:()=>[
       demoClip('sabaidaw/titledaw','SabaiDAW animated title'),
-      tag('p','', "I'm usually one to try and give technology purpose, by that I mean I'd rather have specific tech to do a specific job, rather than having your phone be an everything technology."),
+      tag('p','', "I'm usually one to try and give technology purpose, by that I mean I'd rather have specific tech to do a specific job instead of having your phone be an everything technology."),
       tag('p','', "However, in this case I made a DAW / Sampler / Drum Machine for my iPad, with the intention of using an Apple Pencil to replicate the interaction that inspired me to make SabaiDAW — a beat-making game I used to play on my DSi with a stylus."),
       demoClip('sabaidaw/draw','Sketching a tune in Draw',true),
       tag('h3','', 'Sequencers (SEQ):'),
